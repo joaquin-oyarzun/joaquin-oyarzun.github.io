@@ -6,7 +6,7 @@ nav: true
 nav_order: 2
 ---
 
-Over eight years as a teaching assistant across three universities in Chile and Italy, I have taught mathematics in Spanish and Italian to audiences ranging from mathematics and physics majors to engineering, natural sciences, and future high school teachers. My approach pairs mathematical rigor with active problem-solving, relying on custom problem sets with targeted hints, collaborative activities, and interactive SageMath applets to build intuition alongside formal proofs.
+Since 2018, I have taught fifteen course offerings as a teaching assistant at three universities in Chile and Italy, in Spanish and Italian, for audiences ranging from mathematics and physics majors to engineering, natural sciences, and future high school teachers. My approach pairs mathematical rigor with active problem-solving, relying on custom problem sets with targeted hints, collaborative activities, and interactive SageMath applets to build intuition alongside formal proofs. 
 
 ---
 
