@@ -20,7 +20,7 @@ social: false
 
 I am a third-year PhD candidate in **Computational Mathematics, Learning, and Data Science** at the [Università di Pavia](https://portale.unipv.it/en), working under the supervision of [Marco Veneroni](https://mate.unipv.it/veneroni/).
 
-My research lies in the analysis of nonlinear PDEs and the calculus of variations, with a focus on multiscale systems and the convergence of their discrete approximations. My main tools are variational methods (minimizing movements, Γ- and G-convergence), energy estimates, stability and *a priori* error analysis.
+My research lies in the analysis of nonlinear PDEs and the calculus of variations, with a focus on multiscale systems and the convergence of their discrete approximations. My main tools are variational methods (minimizing movements, Γ- and G-convergence), energy estimates, and *a priori* error analysis.
 
 In my doctoral work, I study how the Kirchhoff Network Model (KNM), a system of ODEs posed on a graph of cardiac cells, converges to the macroscopic Bidomain equations of cardiac electrophysiology. We have established the well-posedness of the network model and its discrete-to-continuum limit ([arXiv:2609.18351](https://arxiv.org/abs/2609.18351), accepted in *Trends in Mathematics*, Springer), and I am currently working on quantitative convergence rates, their numerical corroboration, and electromechanical coupling. Looking ahead, I aim to bring these tools to problems in continuum mechanics, both fluids and solids.
 
