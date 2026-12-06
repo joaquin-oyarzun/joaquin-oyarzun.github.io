@@ -19,7 +19,7 @@ Analysis and numerical approximation of PDEs (well-posedness, regularity, *a pri
 - **Well-Posedness and Discrete-to-Continuum Convergence of the Kirchhoff Network Model**  
   J. Oyarzún and M. Veneroni. Accepted for publication in *Gradient Flows, Evolution Problems and Much More* (L. Ambrosio, A. Mielke, and R. Rossi, eds.), Trends in Mathematics, Springer Nature. Preprint: [arXiv:2609.18351](https://arxiv.org/abs/2609.18351) (2026).
 
-- **Full-Sequence Variational Convergence of the Anisotropic Kirchhoff Network Model to the Bidomain Equations**  
+- **Convergence of the anisotropic Kirchhoff Network Model via G-convergence**  
   J. Oyarzún and M. Veneroni. *In preparation.*
 
 ---
